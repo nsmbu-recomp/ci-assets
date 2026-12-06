@@ -1,4 +1,4 @@
-# Builds SDL 3.4.18 for the nsmbu-recomp release jobs and replaces the sdl3 release
+# Builds SDL 3.4.22 for the nsmbu-recomp release jobs and replaces the sdl3 release
 # in this repo (a prerelease, never marked latest). Those jobs only download it.
 name: SDL3
 

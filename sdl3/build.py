@@ -8,7 +8,7 @@ usage:
   build.py manifest --dist DIR
 
 The published manifest must match tools/release/sdl3.py in nsmbu-recomp:
-SDL 3.4.18 source pin, and the llvm-mingw sha256 values in toolchains.json.
+SDL 3.4.22 source pin, and the llvm-mingw sha256 values in toolchains.json.
 Windows prefixes are shared plus static (the setup program links the static library).
 Linux prefixes are the shared library only, built on Ubuntu 22.04.
 """
@@ -24,9 +24,9 @@ import tempfile
 import urllib.request
 import zipfile
 
-VERSION = "3.4.18"
-URL = "https://github.com/libsdl-org/SDL/releases/download/release-3.4.18/SDL3-3.4.18.tar.gz"
-UPSTREAM_SHA256 = "9c75cf16330322c217dedd2e0609f1124f1b54b8633e763467b4684d0f4334a3"
+VERSION = "3.4.22"
+URL = "https://github.com/libsdl-org/SDL/releases/download/release-3.4.22/SDL3-3.4.22.tar.gz"
+UPSTREAM_SHA256 = "60311d7eb782ba4db8dcf29c01c25e04071973a464a31dd96016dcdbe3ec9427"
 
 MINGW = {
     "llvm-mingw-20260922": {
